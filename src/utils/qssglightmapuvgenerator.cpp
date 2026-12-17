@@ -16,7 +16,7 @@ QT_BEGIN_NAMESPACE
 // lightmap UVs", which is what a mesh without them gets anyway.
 QSSGLightmapUVGeneratorResult QSSGLightmapUVGenerator::run(const QByteArray &, const QByteArray &,
                                                            const QByteArray &, const QByteArray &,
-                                                           QSSGMesh::Mesh::ComponentType, float)
+                                                           QSSGMesh::Mesh::ComponentType, uint)
 {
     return QSSGLightmapUVGeneratorResult();
 }
